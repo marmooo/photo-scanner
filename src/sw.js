@@ -1,15 +1,15 @@
-const cacheName = "2026-10-31 00:00";
+const cacheName = "2026-12-06 00:00";
 const urlsToCache = [
   "/photo-scanner/index.js",
   "/photo-scanner/img/scanner.svg",
   "/photo-scanner/img/loading.gif",
   "/photo-scanner/camera.mp3",
   "/photo-scanner/favicon/favicon.svg",
-  "https://cdn.jsdelivr.net/npm/wasm-feature-detect@1.9.0/dist/umd/index.min.js",
+  "https://cdn.jsdelivr.net/npm/wasm-feature-detect@1.10.1/dist/umd/index.min.js",
 ];
 
 importScripts(
-  "https://cdn.jsdelivr.net/npm/wasm-feature-detect@1.9.0/dist/umd/index.min.js",
+  "https://cdn.jsdelivr.net/npm/wasm-feature-detect@1.10.1/dist/umd/index.min.js",
 );
 
 async function getOpenCVPath() {
